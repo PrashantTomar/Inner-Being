@@ -88,6 +88,18 @@
             }
           },
           {
+            "id": "75a677ea13cb758a",
+            "type": "leaf",
+            "state": {
+              "type": "release-notes",
+              "state": {
+                "currentVersion": "1.15.1"
+              },
+              "icon": "lucide-book-up",
+              "title": "Release Notes 1.15.1"
+            }
+          },
+          {
             "id": "3ad08cc429187e6b",
             "type": "leaf",
             "state": {
@@ -156,7 +168,7 @@
             }
           }
         ],
-        "currentTab": 5
+        "currentTab": 6
       }
     ],
     "direction": "vertical"
@@ -364,7 +376,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "11739e24a4615ef1",
+  "active": "99ee1c83d43bd859",
   "lastOpenFiles": [
     "Inner Being/Research/Home/Speculative streams/Centering into one's own Srim tattva.md",
     "Excalidraw/Micro-service Business KNSK.excalidraw.md",
