@@ -1,10 +1,11 @@
 ---
-Created:
-Notebook:
-modified: 2026-11-28T12:22:00+05:30
+Created: 2026-12-03T13:26:00
+Notebook: "[[Philosophical Spirit Knowledge - MOC]]"
+modified: 2026-12-03T13:31:16+05:30
 ---
 Connected topics :
 
+[[Bhagwat Gita]] - [[Shuddhadvaita]] - [[kevala advaita]]
 
 
 ------------

@@ -13,7 +13,7 @@ Note :
 
 [[Micro-service Business KNSK.excalidraw]]
 
-[[Brainstorming Colorist (1) ]]
+[[Brainstorming Colorist]]
 
 
 
