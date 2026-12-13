@@ -1,7 +1,7 @@
 ---
 Created: 2026-03-07T10:04:00
 Notebook: "[[Philosophical Spirit Knowledge - MOC]]"
-modified: 2026-12-13T14:04:53+05:30
+modified: 2026-12-13T14:17:42+05:30
 ---
 Connected topics :
 [[Personal Intimacy with GOD]] 
@@ -9,7 +9,7 @@ Connected topics :
 
 ------------
 
-Note : 
+Note :
 
 Major event :
 1. ) Yugal Dhyanam was curated by Lord and Yugala Hrudayam was finalized
@@ -124,15 +124,17 @@ Major event :
 110. ) Amount of grace that is required for embodiment of personal philosophy.
 111. ) Vishnu-Lakshmi Sahsranama is all-in-all literally, it was mistake to think of prapanca in god's grace and compassion that flows from these text.
 112. ) Anistha nirvitti ke liye ache se jappa kro.
-113. ) Rama kaanth pushti Purushottama, my final stop, my only path.
-114. ) Satsangh and seva is highest auspiciousness.
-115. ) Shuddhadvaita, deep love and nourishment this is best, pushti marg of LakshmiNarayana.
-116. ) Live as amsha-amshi and anurupa-paraupa bhavam of LakshmiNarayana.
-117. ) Whole life become, artistic flow of divine nourishment.
-118. ) Anuradha is atma-nivedan for me, Anuradha is the path for me.
-119. ) Vyasana, all consuming divine obsession
-120. ) Keep on remembering lord all negative karmas of sleeps will be healed.
-121. ) Ashwini mudra and vajroli mudra is going to be biggest blessing for me.
+113. ) Become skilled enough in every aspect of life.
+114. ) Rama kaanth pushti Purushottama, my final stop, my only path.
+115. ) Satsangh and seva is highest auspiciousness.
+116. ) Shuddhadvaita, deep love and nourishment this is best, pushti marg of LakshmiNarayana, पोषणं तदनुग्रहः
+117. ) Live as amsha-amshi and anurupa-paraupa bhavam of LakshmiNarayana.
+118. ) Whole life become, artistic flow of divine nourishment.
+119. ) Anuradha is atma-nivedan for me, Anuradha is the path for me.
+120. ) Vyasana, all consuming divine obsession
+121. ) Keep on remembering lord all negative karmas of sleeps will be healed.
+122. ) Ashwini mudra and Vajroli mudra is going to be biggest blessing for me.
+123. ) If you have real feelings it reaches the person thats it, true love is self-evident.
 
 
 
