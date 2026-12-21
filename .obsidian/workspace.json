@@ -204,7 +204,7 @@
             }
           }
         ],
-        "currentTab": 13
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -300,6 +300,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "Excalidraw/Micro-service Business KNSK.excalidraw.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -318,6 +319,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
+                "file": "Excalidraw/Micro-service Business KNSK.excalidraw.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -360,6 +362,7 @@
             "state": {
               "type": "outline",
               "state": {
+                "file": "Excalidraw/Micro-service Business KNSK.excalidraw.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -411,7 +414,7 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "c0489a08477d7210",
+  "active": "11739e24a4615ef1",
   "lastOpenFiles": [
     "Inner Being/Research/Home/Kavyatmak Lehrein/Words from Depth/Paused in the eternity.md",
     "Inner Being/Research/Home/Speculative streams/Shyama Sundar.md",
