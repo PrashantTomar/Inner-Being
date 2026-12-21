@@ -284,7 +284,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 229.5
+    "width": 229.5,
+    "collapsed": true
   },
   "right": {
     "id": "64c4ba06bba09625",
@@ -396,7 +397,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -416,21 +418,21 @@
   },
   "active": "11739e24a4615ef1",
   "lastOpenFiles": [
+    "Excalidraw/Spiritual/Esoterica revelations.md",
+    "Inner Being/Research/Home/Speculative streams/Living the LakshmiNarayana way.md",
+    "Inner Being/Research/Home/Speculative streams/Saturn in 8th house.md",
+    "Inner Being/Research/Home/Speculative streams/Swarupa Lakshsna.md",
+    "Inner Being/Research/Home/Kavyatmak Lehrein/Lyricism/Humbled.md",
+    "Excalidraw/Micro-service Business KNSK.excalidraw.md",
     "Inner Being/Research/Home/Kavyatmak Lehrein/Words from Depth/Paused in the eternity.md",
     "Inner Being/Research/Home/Speculative streams/Shyama Sundar.md",
-    "Inner Being/Research/Home/Kavyatmak Lehrein/Lyricism/Humbled.md",
     "Inner Being/Research/Home/Speculative streams/The courage to be loved by higher principles of life.md",
-    "Excalidraw/Spiritual/Esoterica revelations.md",
-    "Excalidraw/Micro-service Business KNSK.excalidraw.md",
     "Inner Being/Research/Home/Speculative streams/Centering into one's own Srim tattva.md",
     "Daily Workflow/Daily workflow visualization 10 Feb.md",
     "Inner Being/Research/Home/Speculative streams/True Stability of LakshmiNarayana.md",
     "Inner Being/Research/Home/Speculative streams/Attachment, Detachment and Pratibhijna.md",
     "Inner Being/Research/Home/Speculative streams/Why I choose to be Self-Obsessed and will continue to do so till last breath.md",
     "Inner Being/Research/Home/Speculative streams/Brainstorming Colorist.md",
-    "Inner Being/Research/Home/Speculative streams/Living the LakshmiNarayana way.md",
-    "Inner Being/Research/Home/Speculative streams/Saturn in 8th house.md",
-    "Inner Being/Research/Home/Speculative streams/Swarupa Lakshsna.md",
     "Inner Being/Research/Home/Speculative streams/That inherent sadness within you.md",
     "Inner Being/Research/Home/Speculative streams/Srinivasayy.md",
     "Inner Being/Research/Home/Speculative streams/Sringar of Manas with Rasa of Deity.md",
