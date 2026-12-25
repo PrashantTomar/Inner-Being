@@ -1,7 +1,7 @@
 ---
 Created: 2026-12-03T15:17:00
 Notebook: "[[Inner Astrology - MOC]]"
-modified: 2026-12-03T15:41:43+05:30
+modified: 2026-12-25T15:37:29+05:30
 ---
 Connected topics :
 
@@ -16,7 +16,7 @@ Note :
 
 with lord of any house, going into it, will always face negative and conspiring energy.
 
-Now with Saturn in 8th house
+Now with Saturn in 8th house, this house becomes center of karma, so 
 
 
 

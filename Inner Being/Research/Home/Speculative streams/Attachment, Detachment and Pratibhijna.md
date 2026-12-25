@@ -1,7 +1,7 @@
 ---
 Created: 2026-02-14T19:59:00
 Notebook: "[[Philosophical Spirit Knowledge - MOC]]"
-modified: 2026-10-15T19:00:28+05:30
+modified: 2026-12-25T15:31:45+05:30
 ---
 Connected topics :
 [[Pratibhijna]] 
@@ -10,6 +10,7 @@ Connected topics :
 ------------
 
 Note : 
+
 
 
 
