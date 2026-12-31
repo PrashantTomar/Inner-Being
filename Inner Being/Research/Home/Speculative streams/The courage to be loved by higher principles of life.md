@@ -1,7 +1,7 @@
 ---
 Created: 2026-03-07T10:04:00
 Notebook: "[[Philosophical Spirit Knowledge - MOC]]"
-modified: 2026-12-13T14:17:42+05:30
+modified: 2026-12-31T15:58:10+05:30
 ---
 Connected topics :
 [[Personal Intimacy with GOD]] 
@@ -82,7 +82,7 @@ Major event :
 68. ) Meditating on philosophical depth of SELF, just out of joy
 69. ) Essential Gita, Prem Anukampa
 70. ) kinchit ahamkaram, shudha ahamkara, ashuda ahamkara
-71. ) inspection of special stagem a fatal error from neophyte
+71. ) inspection of special stage a fatal error from neophyte
 72. ) Completing all ancestor karma from root
 73. ) There is this dogmatic and ritualistic fear
 74. ) Nirashi and aparigrha is natural state of abundance, chintyachinta bhedha
@@ -122,7 +122,7 @@ Major event :
 108. ) Adi-mudra/ Gupt Hari Mudra, Ashwini mudra and recognition of spanda in muladhara chakra.
 109. ) Coming back to Art, and receptive to qualitative SELF-Reflection.
 110. ) Amount of grace that is required for embodiment of personal philosophy.
-111. ) Vishnu-Lakshmi Sahsranama is all-in-all literally, it was mistake to think of prapanca in god's grace and compassion that flows from these text.
+111. ) Vishnu-Lakshmi Sahsranama is all-in-all literally, it was mistake to think of prapanca in god's grace and compassion that flows from these shabdh brahman.
 112. ) Anistha nirvitti ke liye ache se jappa kro.
 113. ) Become skilled enough in every aspect of life.
 114. ) Rama kaanth pushti Purushottama, my final stop, my only path.
@@ -135,6 +135,7 @@ Major event :
 121. ) Keep on remembering lord all negative karmas of sleeps will be healed.
 122. ) Ashwini mudra and Vajroli mudra is going to be biggest blessing for me.
 123. ) If you have real feelings it reaches the person thats it, true love is self-evident.
+124. ) Shuddhadvaita, deep love and nourishment this is best, pushti marg of LakshmiNarayana, पोषणं तदनुग्रहः, Vivek-Dhairya-Ashray.
 
 
 

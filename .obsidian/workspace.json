@@ -48,18 +48,6 @@
             }
           },
           {
-            "id": "7ec6e4efda7f070f",
-            "type": "leaf",
-            "state": {
-              "type": "release-notes",
-              "state": {
-                "currentVersion": "1.16.2"
-              },
-              "icon": "lucide-book-up",
-              "title": "Release Notes 1.16.2"
-            }
-          },
-          {
             "id": "e599e3027ef258c3",
             "type": "leaf",
             "state": {
@@ -93,7 +81,10 @@
               "state": {
                 "file": "Inner Being/Research/Home/Speculative streams/The courage to be loved by higher principles of life.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "The courage to be loved by higher principles of life"
@@ -107,14 +98,17 @@
               "state": {
                 "file": "Inner Being/Research/Home/Esoterica/Centering Wisdom/Embodiment of personal philosophy.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "Embodiment of personal philosophy"
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -326,8 +320,10 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a24db23f291dc718",
+  "active": "eda2b845e6b347db",
   "lastOpenFiles": [
+    "Inner Being/Research/Home/Esoterica/Centering Wisdom/Embodiment of personal philosophy.md",
+    "Inner Being/Research/Home/Esoterica/Inner Astrology/Only remedy and lesson for twin-flame union.md",
     "Excalidraw/Spiritual/Esoterica revelations.md",
     "Inner Being/Research/Home/Speculative streams/Saturn in 8th house.md",
     "Inner Being/Research/Home/Speculative streams/The courage to be loved by higher principles of life.md",
@@ -340,7 +336,6 @@
     "Inner Being/Research/Home/Speculative streams/Brainstorming Colorist.md",
     "Inner Being/Research/Home/Speculative streams/Living the LakshmiNarayana way.md",
     "Inner Being/Research/Home/Speculative streams/Swarupa Lakshsna.md",
-    "Inner Being/Research/Home/Esoterica/Centering Wisdom/Embodiment of personal philosophy.md",
     "Inner Being/Research/Home/Kavyatmak Lehrein/Lyricism/Humbled.md",
     "Inner Being/Research/Home/Esoterica/Spirit/Deity/Yugala Consciousness.md",
     "Inner Being/Research/Home/Kavyatmak Lehrein/Words from Depth/Paused in the eternity.md",
@@ -354,7 +349,6 @@
     "Inner Being/Research/Home/Speculative streams/Playing hide and seek with oneself..md",
     "Inner Being/Research/Home/Speculative streams/Path of nourishment, aesthetics and sringara bhavam.md",
     "Inner Being/Research/Home/Speculative streams/Parameshi Jaganmatah.md",
-    "Inner Being/Research/Home/Speculative streams/Merging into absolute Beauty.md",
     "Inner Being/Research/Home/Esoterica/Spirit/Philosophical Spirit-Knowledge/Spirit Knowledge- Base.base",
     "Inner Being/Research/Home/Esoterica/Psycho-Spiritual Modeling",
     "Inner Being/Research/Home/Academics/Computer Science",
